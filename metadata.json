@@ -1,0 +1,6 @@
+{
+  "name": "محلل حزم APK",
+  "description": "أداة متكاملة بالعربية لاستعراض ملفات APK وتحليلها وتعديلها وفك تشفيرها بمساعدة الذكاء الاصطناعي داخل المتصفح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
